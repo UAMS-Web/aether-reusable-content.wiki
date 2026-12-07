@@ -1,4 +1,4 @@
-Written against v0.1.2.
+Written against v0.2.0.
 
 What the add-on provides, by handle. The add-on has no settings yet: `config/aether-reusable-content.php` holds none, and the collection itself, its fields and its routes stay in the host site's content and `config/statamic/` files.
 
@@ -28,6 +28,8 @@ Both import the host fieldset `uamsweb_computed_content_usage` for their read-on
 | Bard set | `reusable_content` | Reusable Content | One basic page entry. |
 
 Both sit in the page builder's `reusable_content` group. The add-on registers each at boot unless the page builder already holds the handle, so a page builder release that still ships them keeps them. The page builder's `blocks.disabled` and `sets.disabled` config lists turn either off by handle.
+
+The two blueprints' `content` and `page_builder` fields offer every set and block the page builder's registry holds, not only these two. From page builder v0.5.0 the `table` Bard set is registered by `uams-web/aether-tables` v0.4.0 or later, and from v0.4.0 the `uamsweb_block_fad_clinical_resources`, `uamsweb_block_fad_expertise` and `uamsweb_block_fad_locations` blocks by `uams-web/aether-clinical` v0.4.0 or later. A host whose reusable content entries hold that set or those blocks installs the matching add-on; this add-on suggests both and requires neither.
 
 ## Tag
 
